@@ -1,1 +1,334 @@
 
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE | Premium Clinical Cosmetics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,400,500,600&f[]=cabinet-grotesk@300,400,700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Cabinet Grotesk', 'sans-serif'], display: ['Clash Display', 'sans-serif'] },
+                    colors: { luxury: { 900: '#050505', 800: '#111111', 700: '#1A1A1A', gold: '#C5A880', stone: '#E8E6E1' } }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #050505; color: #E8E6E1; overflow-x: hidden; }
+        ::-webkit-scrollbar { display: none; }
+        .glass { background: rgba(5,5,5,0.7); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .clip-text { background: linear-gradient(to right, #E8E6E1, #C5A880); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        
+        /* Utility for GSAP Reveals */
+        .reveal { opacity: 0; transform: translateY(40px); }
+    </style>
+</head>
+<body class="selection:bg-luxury-gold selection:text-luxury-900">
+
+    <nav class="fixed w-full z-50 glass py-5 px-8 flex justify-between items-center transition-all duration-300" id="nav">
+        <div class="hidden md:flex gap-8 text-xs tracking-[0.2em] uppercase font-medium">
+            <a href="#products" class="hover:text-luxury-gold transition-colors">Products</a>
+            <a href="#services" class="hover:text-luxury-gold transition-colors">Services</a>
+            <a href="#gallery" class="hover:text-luxury-gold transition-colors">Gallery</a>
+        </div>
+        <div class="font-display text-3xl font-semibold tracking-widest uppercase text-center w-full md:w-auto">Lumière</div>
+        <div class="hidden md:flex gap-8 text-xs tracking-[0.2em] uppercase font-medium">
+            <a href="#pricing" class="hover:text-luxury-gold transition-colors">Pricing</a>
+            <a href="#contact" class="hover:text-luxury-gold transition-colors">Contact</a>
+            <span class="text-luxury-gold cursor-pointer">Cart (0)</span>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden" id="home">
+        <img src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=2574&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover opacity-40 scale-105" id="hero-img" alt="Hero">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-luxury-900/50 to-luxury-900"></div>
+        <div class="relative z-10 text-center flex flex-col items-center px-4 mt-12">
+            <h1 class="font-display text-6xl md:text-[10rem] leading-none tracking-tighter clip-text hero-text opacity-0">HYPER-REAL</h1>
+            <h1 class="font-display text-5xl md:text-[8rem] leading-none tracking-tighter text-luxury-stone/80 hero-text opacity-0 italic">RADIANCE</h1>
+            <p class="mt-8 text-sm md:text-lg tracking-[0.2em] uppercase text-luxury-stone/60 max-w-xl hero-text opacity-0">Clinical precision meets vintage aesthetics.</p>
+        </div>
+    </section>
+
+    <section class="py-12 border-b border-luxury-800 bg-luxury-900">
+        <p class="text-center text-xs tracking-[0.3em] uppercase text-luxury-stone/40 mb-8">Formulated in collaboration with</p>
+        <div class="flex flex-wrap justify-center gap-12 md:gap-24 opacity-50 grayscale">
+            <h3 class="font-display text-2xl tracking-widest">VOGUE</h3>
+            <h3 class="font-display text-2xl tracking-widest">BAZAAR</h3>
+            <h3 class="font-display text-2xl tracking-widest">ELLE</h3>
+            <h3 class="font-display text-2xl tracking-widest">ALLURE</h3>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 md:px-16 bg-luxury-900" id="services">
+        <div class="mb-20 text-center reveal">
+            <h2 class="font-display text-5xl md:text-7xl tracking-tighter">THE ATELIER</h2>
+            <p class="text-luxury-stone/50 tracking-widest uppercase text-sm mt-4">Bespoke Skin Services</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-12 border border-luxury-800 hover:border-luxury-gold/50 transition-colors group reveal">
+                <span class="text-luxury-gold font-display text-xl">01</span>
+                <h3 class="font-display text-3xl mt-6 mb-4">Skin Architecture</h3>
+                <p class="text-luxury-stone/60 font-light leading-relaxed text-sm">A 60-minute deep structural analysis using 4K dermal imaging to map your exact moisture and lipid needs.</p>
+            </div>
+            <div class="p-12 border border-luxury-800 hover:border-luxury-gold/50 transition-colors group reveal">
+                <span class="text-luxury-gold font-display text-xl">02</span>
+                <h3 class="font-display text-3xl mt-6 mb-4">Custom Blending</h3>
+                <p class="text-luxury-stone/60 font-light leading-relaxed text-sm">We compound raw, regional botanicals with clinical actives to create a serum uniquely coded to your DNA.</p>
+            </div>
+            <div class="p-12 border border-luxury-800 hover:border-luxury-gold/50 transition-colors group reveal">
+                <span class="text-luxury-gold font-display text-xl">03</span>
+                <h3 class="font-display text-3xl mt-6 mb-4">The Kerala Glow</h3>
+                <p class="text-luxury-stone/60 font-light leading-relaxed text-sm">Our signature restorative facial combining traditional hyper-potent Ayurvedic extracts with modern extraction science.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-luxury-800 border-y border-luxury-700" id="products">
+        <div class="px-8 md:px-16 mb-16 reveal">
+            <h2 class="font-display text-5xl md:text-7xl tracking-tighter">THE ARCHIVE</h2>
+            <p class="text-luxury-stone/50 tracking-widest uppercase text-sm mt-4">Curated Essentials</p>
+        </div>
+        <div class="flex overflow-x-auto hide-scroll gap-8 px-8 md:px-16 pb-12 snap-x">
+            <div class="min-w-[300px] md:min-w-[400px] snap-center group reveal">
+                <div class="h-[450px] overflow-hidden bg-luxury-900 relative">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1287&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" alt="Serum">
+                </div>
+                <div class="mt-6 flex justify-between items-end">
+                    <div>
+                        <h3 class="font-display text-2xl">Midnight Elixir</h3>
+                        <p class="text-luxury-stone/50 text-xs tracking-widest uppercase mt-1">Cellular Repair</p>
+                    </div>
+                    <p class="font-display text-xl text-luxury-gold">$120</p>
+                </div>
+            </div>
+            <div class="min-w-[300px] md:min-w-[400px] snap-center group reveal">
+                <div class="h-[450px] overflow-hidden bg-luxury-900 relative">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=1353&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" alt="Cream">
+                </div>
+                <div class="mt-6 flex justify-between items-end">
+                    <div>
+                        <h3 class="font-display text-2xl">Retro Matte Creme</h3>
+                        <p class="text-luxury-stone/50 text-xs tracking-widest uppercase mt-1">Barrier Defense</p>
+                    </div>
+                    <p class="font-display text-xl text-luxury-gold">$95</p>
+                </div>
+            </div>
+            <div class="min-w-[300px] md:min-w-[400px] snap-center group reveal">
+                <div class="h-[450px] overflow-hidden bg-luxury-900 relative">
+                    <img src="https://images.unsplash.com/photo-1599305090598-fe179d501227?q=80&w=1364&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" alt="Cleanser">
+                </div>
+                <div class="mt-6 flex justify-between items-end">
+                    <div>
+                        <h3 class="font-display text-2xl">Velvet Polish</h3>
+                        <p class="text-luxury-stone/50 text-xs tracking-widest uppercase mt-1">Pore Refining</p>
+                    </div>
+                    <p class="font-display text-xl text-luxury-gold">$65</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 md:px-16 bg-luxury-900" id="gallery">
+        <h2 class="font-display text-5xl md:text-7xl tracking-tighter mb-16 reveal">LOOKBOOK</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+            <div class="col-span-2 row-span-2 overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1512496015851-a1cbfc38384c?q=80&w=1471&auto=format&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Model">
+            </div>
+            <div class="overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1615397347202-cc9b1526ec11?q=80&w=1287&auto=format&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Texture">
+            </div>
+            <div class="overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1480&auto=format&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Product Drop">
+            </div>
+            <div class="col-span-2 overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1579445100142-d61ec14e5a95?q=80&w=1446&auto=format&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Editorial">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-luxury-800 flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 text-[20rem] font-display text-luxury-700/30 flex items-center justify-center opacity-50 pointer-events-none tracking-tighter">"</div>
+        <div class="relative z-10 max-w-4xl px-8 text-center reveal">
+            <h2 class="font-display text-3xl md:text-5xl leading-tight tracking-wide italic">"The texture is unlike anything else. It leaves a flawless, hyper-realistic finish that completely transformed my skin's architecture."</h2>
+            <p class="mt-8 text-xs tracking-[0.3em] uppercase text-luxury-gold">— Harper's Bazaar Beauty Editor</p>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 md:px-16 bg-luxury-900" id="pricing">
+        <div class="mb-20 text-center reveal">
+            <h2 class="font-display text-5xl md:text-7xl tracking-tighter">THE REGIMEN</h2>
+            <p class="text-luxury-stone/50 tracking-widest uppercase text-sm mt-4">Curated Kits</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="p-10 border border-luxury-800 flex flex-col reveal">
+                <h3 class="font-display text-2xl mb-2">The Core</h3>
+                <p class="text-luxury-stone/50 text-sm mb-8">Daily essentials.</p>
+                <p class="font-display text-5xl mb-8">$150<span class="text-lg text-luxury-stone/30">/set</span></p>
+                <ul class="space-y-4 text-sm font-light text-luxury-stone/80 mb-12 flex-grow">
+                    <li class="flex justify-between border-b border-luxury-800 pb-2"><span>Velvet Polish</span> <span>Included</span></li>
+                    <li class="flex justify-between border-b border-luxury-800 pb-2"><span>Aura Essence</span> <span>Included</span></li>
+                </ul>
+                <button class="w-full py-4 uppercase text-xs tracking-widest border border-luxury-stone hover:bg-luxury-stone hover:text-luxury-900 transition-colors">Select Core</button>
+            </div>
+            <div class="p-10 border border-luxury-gold bg-luxury-800 relative transform md:-translate-y-4 flex flex-col reveal">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-luxury-gold text-luxury-900 text-[10px] uppercase tracking-[0.2em] px-4 py-1">Most Popular</div>
+                <h3 class="font-display text-2xl mb-2 text-luxury-gold">The Architect</h3>
+                <p class="text-luxury-stone/50 text-sm mb-8">Complete cellular overhaul.</p>
+                <p class="font-display text-5xl mb-8">$285<span class="text-lg text-luxury-stone/30">/set</span></p>
+                <ul class="space-y-4 text-sm font-light text-luxury-stone/80 mb-12 flex-grow">
+                    <li class="flex justify-between border-b border-luxury-700 pb-2"><span>Velvet Polish</span> <span>Included</span></li>
+                    <li class="flex justify-between border-b border-luxury-700 pb-2"><span>Midnight Elixir</span> <span>Included</span></li>
+                    <li class="flex justify-between border-b border-luxury-700 pb-2"><span>Retro Matte Creme</span> <span>Included</span></li>
+                </ul>
+                <button class="w-full py-4 uppercase text-xs tracking-widest bg-luxury-gold text-luxury-900 hover:bg-white transition-colors">Select Architect</button>
+            </div>
+            <div class="p-10 border border-luxury-800 flex flex-col reveal">
+                <h3 class="font-display text-2xl mb-2">The Bespoke</h3>
+                <p class="text-luxury-stone/50 text-sm mb-8">Custom lab blended.</p>
+                <p class="font-display text-5xl mb-8">$450<span class="text-lg text-luxury-stone/30">/set</span></p>
+                <ul class="space-y-4 text-sm font-light text-luxury-stone/80 mb-12 flex-grow">
+                    <li class="flex justify-between border-b border-luxury-800 pb-2"><span>Full Architect Kit</span> <span>Included</span></li>
+                    <li class="flex justify-between border-b border-luxury-800 pb-2"><span>1-on-1 Consultation</span> <span>Included</span></li>
+                    <li class="flex justify-between border-b border-luxury-800 pb-2"><span>Custom DNA Serum</span> <span>Included</span></li>
+                </ul>
+                <button class="w-full py-4 uppercase text-xs tracking-widest border border-luxury-stone hover:bg-luxury-stone hover:text-luxury-900 transition-colors">Inquire</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 md:px-16 border-y border-luxury-800" id="blogs">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+            <div>
+                <h2 class="font-display text-5xl md:text-7xl tracking-tighter">JOURNAL</h2>
+                <p class="text-luxury-stone/50 tracking-widest uppercase text-sm mt-4">Science & Aesthetics</p>
+            </div>
+            <a href="#" class="text-xs tracking-[0.2em] uppercase border-b border-luxury-gold text-luxury-gold pb-1 mt-6 md:mt-0">Read All</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="group cursor-pointer reveal">
+                <div class="overflow-hidden h-[300px] bg-luxury-800 mb-6">
+                    <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=1287&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700" alt="Lab">
+                </div>
+                <p class="text-luxury-gold text-xs tracking-[0.2em] uppercase mb-3">Ingredient Focus</p>
+                <h3 class="font-display text-3xl group-hover:text-luxury-stone/80 transition-colors">The Anatomy of Squalane</h3>
+            </div>
+            <div class="group cursor-pointer reveal">
+                <div class="overflow-hidden h-[300px] bg-luxury-800 mb-6">
+                    <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=1374&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700" alt="Skin">
+                </div>
+                <p class="text-luxury-gold text-xs tracking-[0.2em] uppercase mb-3">Routine</p>
+                <h3 class="font-display text-3xl group-hover:text-luxury-stone/80 transition-colors">Decoding the Cinematic Glow</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 md:px-16 bg-luxury-900 flex flex-col md:flex-row gap-16" id="contact">
+        <div class="w-full md:w-1/2 reveal">
+            <h2 class="font-display text-5xl md:text-7xl tracking-tighter mb-8">CONNECT</h2>
+            <p class="text-luxury-stone/60 font-light mb-12 max-w-md">For private consultations, press inquiries, or order support, leave us a message. Our concierges reply within 24 hours.</p>
+            
+            <form class="space-y-8">
+                <div>
+                    <input type="text" placeholder="YOUR NAME" class="w-full bg-transparent border-b border-luxury-800 pb-4 outline-none text-sm tracking-widest uppercase focus:border-luxury-gold transition-colors placeholder:text-luxury-stone/30">
+                </div>
+                <div>
+                    <input type="email" placeholder="YOUR EMAIL" class="w-full bg-transparent border-b border-luxury-800 pb-4 outline-none text-sm tracking-widest uppercase focus:border-luxury-gold transition-colors placeholder:text-luxury-stone/30">
+                </div>
+                <div>
+                    <textarea placeholder="MESSAGE" rows="4" class="w-full bg-transparent border-b border-luxury-800 pb-4 outline-none text-sm tracking-widest uppercase focus:border-luxury-gold transition-colors placeholder:text-luxury-stone/30 resize-none"></textarea>
+                </div>
+                <button type="button" class="px-10 py-4 border border-luxury-stone uppercase text-xs tracking-widest hover:bg-luxury-stone hover:text-luxury-900 transition-colors">Send Inquiry</button>
+            </form>
+        </div>
+        <div class="w-full md:w-1/2 h-[600px] bg-luxury-800 overflow-hidden reveal">
+             <img src="https://images.unsplash.com/photo-1616683880461-805f15c7e1db?q=80&w=1287&auto=format&fit=crop" class="w-full h-full object-cover grayscale" alt="Contact Aesthetic">
+        </div>
+    </section>
+
+    <footer class="bg-luxury-800 pt-24 pb-12 px-8 md:px-16">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-2">
+                <h2 class="font-display text-4xl tracking-widest uppercase mb-6">LUMIÈRE</h2>
+                <p class="text-luxury-stone/40 text-sm font-light max-w-sm">The intersection of hyper-realistic aesthetics and clinical dermatology.</p>
+            </div>
+            <div>
+                <h4 class="text-xs tracking-[0.2em] uppercase text-luxury-gold mb-6">Navigation</h4>
+                <ul class="space-y-3 text-sm tracking-widest uppercase text-luxury-stone/60">
+                    <li><a href="#products" class="hover:text-luxury-stone transition-colors">Shop</a></li>
+                    <li><a href="#services" class="hover:text-luxury-stone transition-colors">Services</a></li>
+                    <li><a href="#gallery" class="hover:text-luxury-stone transition-colors">Lookbook</a></li>
+                    <li><a href="#pricing" class="hover:text-luxury-stone transition-colors">Kits</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xs tracking-[0.2em] uppercase text-luxury-gold mb-6">Studio</h4>
+                <ul class="space-y-3 text-sm tracking-widest uppercase text-luxury-stone/60">
+                    <li>Flagship Store</li>
+                    <li>Race Course Road</li>
+                    <li>Coimbatore, TN 641018</li>
+                </ul>
+            </div>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between border-t border-luxury-700 pt-8 text-xs tracking-[0.2em] uppercase text-luxury-stone/30">
+            <p>&copy; 2026 LUMIÈRE Cosmetics. Developed by Netsaurs</p>
+            <div class="flex gap-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-luxury-stone">Instagram</a>
+                <a href="#" class="hover:text-luxury-stone">Twitter</a>
+                <a href="#" class="hover:text-luxury-stone">Awwwards</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Smooth Scroll (Lenis)
+        const lenis = new Lenis({ duration: 1.2, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)) });
+        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+        requestAnimationFrame(raf);
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((time) => { lenis.raf(time * 1000) });
+        gsap.ticker.lagSmoothing(0, 0);
+
+        // Navbar Hide/Show on Scroll
+        let lastScroll = 0;
+        const nav = document.getElementById('nav');
+        lenis.on('scroll', (e) => {
+            const currentScroll = e.scroll;
+            if (currentScroll > 100) {
+                if (currentScroll > lastScroll) { nav.style.transform = 'translateY(-100%)'; } // Scroll down
+                else { nav.style.transform = 'translateY(0)'; } // Scroll up
+            }
+            lastScroll = currentScroll;
+        });
+
+        // Hero Animation
+        window.addEventListener('load', () => {
+            gsap.to("#hero-img", { scale: 1, duration: 3, ease: "power3.out" });
+            gsap.to(".hero-text", { y: 0, opacity: 1, duration: 1.5, stagger: 0.2, ease: "power4.out", delay: 0.2 });
+        });
+
+        // Universal Scroll Reveals for Sections
+        const revealElements = document.querySelectorAll('.reveal');
+        revealElements.forEach((el) => {
+            gsap.to(el, {
+                scrollTrigger: { trigger: el, start: "top 85%" },
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                ease: "power3.out"
+            });
+        });
+    </script>
+</body>
+</html>
